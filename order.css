@@ -1,0 +1,1832 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+nav{
+background: #abbaab;
+}
+.btnen{
+width: 40%;
+margin-left: 10px;
+background-color: rgb(248, 234, 224);
+border-radius: 8px;
+}
+.btnen a{
+  color: black;
+  text-decoration: none;
+}
+.btnen:hover{
+  background-color: red;
+}
+.btnen a:hover{
+color: #fff;
+}
+.box{
+  width: 90vw;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+ align-items: center;
+}
+.box1{
+  width: 55%;
+  height: 90%;
+  border-radius: 10px;
+  margin-left: 10%;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.box2{
+  width: 28%;
+  height: 75%;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+#order{
+  width: 85%;
+  height: 45px;
+  margin-top: 30px;
+  margin-left: 50px;
+  text-align: center;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  border-radius: 2px;
+}
+#order::placeholder{
+  color: red !important;
+  opacity: 1;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+    font-size: 14px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 500;
+  border-radius: 2px;
+}
+#customer{
+  margin-left: 30px;
+  width: 66%;
+  height: 40px;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  border-radius: 4px;
+}
+#input-group{
+  margin-left: 44px;
+  width: 66%;
+  height: 40px;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  border-radius: 4px;
+}
+.area-box{
+  display: flex;
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 5px;
+  margin-top: 25px;
+  width: 66.5%;
+  height: 40px;
+}
+.radio-item input{
+  width: 20px;
+  height: 18px;
+  cursor: pointer;
+}
+.radio-item{
+  display: flex;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  align-items: center;
+  margin-top:5px
+}
+.delivery{
+  display: flex;
+  gap: 30px;
+  
+}
+.text{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 45px;
+ ;
+}
+.text-group textarea{
+  padding: 10px;
+   font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500
+}
+#office{
+  margin-left: 10px;
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 30px;
+  font-family: "Oswald", sans-serif;
+  font-weight: bold;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 18px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.box-input{
+  display: flex;
+  justify-content: space-between;
+}
+#coupon-input{
+  margin:3px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  padding: 6px;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 17px;
+  text-align: center;
+  border: 2px solid rgb(8, 28, 255);
+  cursor: pointer;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-left: 3px;
+}
+
+#box-apply:hover{
+  background-color: blue;
+}
+ #box-apply::placeholder {
+  color:blue !important;
+}
+ #box-apply:hover::placeholder {
+  color:#fff !important;
+}
+.Charge-taka{
+  display: flex;
+  padding: 30px 0  0 20px;
+  gap: 80px;
+}
+.Charge-taka h5{
+  font-size: 17px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Charge-takar{
+  display: flex;
+  padding: 0 0  0 20px;
+  gap: 43px;
+}
+.Charge-takar h5{
+  font-size: 17px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Charge-takaer{
+  display: flex;
+  padding: 0 0  0 20px;
+  gap: 100px;
+}
+.Charge-takaer h5{
+  font-size: 17px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.check-box input{
+  width: 20px;
+  height: 18px;
+  cursor: pointer;
+  
+}
+.check-box{
+  cursor: pointer;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.btne{
+  width: 70%;
+  height: 50px;
+  background: #28A745;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin:30px 0 0 53px;
+  cursor: pointer;
+}
+.btne:hover{
+  background-color: rgb(170, 184, 21);
+}
+.btne a{
+  text-decoration: none;
+  color: white;
+  padding: 6px;
+  text-align: center;
+  font-size: 18px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 600;
+}
+.box-Product{
+  width: 83%;
+  height: 245px;
+  border-radius: 10px;
+  margin-left: 9%;
+  margin-bottom: 30px;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.box-Product h2{
+  padding:10px 0 0 20px;
+  font-size: 30px;
+  font-family: "Oswald", sans-serif;
+  font-weight: bold;
+}
+.box-ecommerce{
+  display: flex;
+  justify-content: space-between;
+  background-color: #c8d6e5;
+  width: 98%;
+  height: 50px;
+  margin:20px 0 0 13px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.image{
+  display: flex;
+  gap: 30px;
+  padding: 12px 0 0 20px;
+}
+.image p,span{
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Quantity{
+  display: flex;
+  gap: 30px;
+  padding: 13px 0 0 20px;
+}
+.Quantity p,span{
+    font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Total{
+  padding: 13px 40px 0 0;
+    font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.formal{
+  display: flex;
+  justify-content: space-between;
+  margin:30px 0 0 13px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.mens{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin:15px 0 0 10px;
+}
+.mens img{
+  width: auto;
+  height: 70px;
+}
+.mens a{
+font-size: 18px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 400;
+color:black;
+text-decoration: none;
+}
+.mens a:hover{
+  color:blue;
+}
+.cart{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-right: 5%;
+  margin-top: 30px;
+}
+
+.qty-box{
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.qty-box button{
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #eee;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.qty-box input{
+  width: 50px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+footer{
+    background:#34495e;
+    margin-top: auto;
+    width: 100%;
+    height: auto;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 10px;
+    color:#fff;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 70px;
+  padding: 80px;
+}
+.bssses h2{
+text-transform: uppercase;
+font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  color: #f26405;
+  text-transform: uppercase;
+  font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+}
+.bssses p{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.2;
+}
+.bssseses h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 8px;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.men{
+  display: flex;
+  flex-direction: column;
+}
+.men li a{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.men a:hover{
+  color:#2fff00;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.us{
+   display: flex;
+  flex-direction: column;
+}
+.us li a{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.us a:hover{
+  color:#2fff00;
+}
+.bssseser h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 15px;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.cont{
+  display: flex;
+  flex-direction: column;
+}
+.cont li a{
+ padding-top: 20px;
+font-size: 20px;
+font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.cont a:hover{
+color:#2fff00;
+}
+.bssseste h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 25px;
+}
+.bsssessee h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 35px;
+}
+.fabra{
+  display: flex;
+}
+.fabra li a{
+  padding:5px;
+  color: #fff;
+  font-size: 25px;
+}
+.foooter-box{
+  width: 100%;
+  height: auto;
+  background-color: #1e272e;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.foooter-box p{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+}
+ .foooter-box span{
+  color:crimson;
+ }
+ @media screen and (max-width:1400px){
+ #order{
+  font-size: 14px;
+}
+#customer{
+  margin-left: 20px;
+  width: 65%;
+}
+#input-group{
+  margin-left: 34px;
+  width: 65%;
+}
+.radio-item{
+  font-size: 11px;
+}
+.delivery{
+  display: flex;
+  gap: 17px;
+  align-items: center;
+}
+
+
+.text-group textarea{
+  padding: 10px;
+  width: 90%;
+  height: 50px;
+  font-size: 14px;
+  margin-left: 5px;
+}
+#office{
+  margin-left: 10px;
+}
+ }
+ @media screen and (max-width:1200px){
+.box{
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  margin-right: 500px;
+}
+.box1{
+  width: 88%;
+  height: 600px;
+  border-radius: 10px;
+  margin-left: 10%;
+}
+#order{
+  width: 85%;
+  height: 48px;
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 15px;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 15px;
+}
+#customer{
+  margin-left: 16px;
+  width: 67%;
+  height: 40px;
+  font-size: 15px;
+
+}
+#input-group{
+  margin-left: 26px;
+  width: 67%;
+  height: 40px;
+  font-size: 15px;
+}
+.area-box{
+  border-radius: 5px;
+  padding: 5px;
+  margin-top: 25px;
+  width: 67%;
+  height: 40px;
+}
+.radio-item input{
+  width: 21px;
+  height: 18px;
+  cursor: pointer;
+}
+.radio-item{
+  font-size: 13px;
+}
+.delivery{
+  gap: 18px;
+}
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 55px; 
+}
+.text-group textarea{
+  padding: 10px;
+  width: 96%;
+  height: 50px;
+  font-size: 14px;
+  margin-left: 45px;
+}
+#office{
+  margin-left: 50px;
+}
+.box2{
+  width: 70%;
+  height: 560px;
+  margin-left: 102px;
+  margin-top: 5%;
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 38px;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 25px;
+}
+#coupon-input{
+  margin:1px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  padding: 6px;
+  font-size: 20px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 18px;
+  margin-top: 4px;
+}
+.mens img{
+  width: auto;
+  height: 68px;
+}
+.check-box input{
+  width: 20px;
+  height: 18px;
+}
+.check-box{
+  font-size: 20px;
+}
+.btne{
+  width: 70%;
+  height: 48px;
+  margin:15px 0 20px 53px;
+}
+.btne a{
+  font-size: 28px;
+}
+.box-Product{
+  width: 83%;
+  margin-left: 9%;
+  margin-top: 60%;
+}
+.box-Product h2{
+  padding:10px 0 0 20px;
+  font-size: 30px;
+  font-family: "Oswald", sans-serif;
+  font-weight: bold;
+}
+.box-ecommerce{
+  display: flex;
+  justify-content: space-between;
+  background-color: #c8d6e5;
+  width: 98%;
+  height: 50px;
+  margin:20px 0 0 13px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.image{
+  display: flex;
+  gap: 30px;
+  padding: 12px 0 0 20px;
+}
+.image p,span{
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Quantity{
+  display: flex;
+  gap: 30px;
+  padding: 13px 0 0 20px;
+}
+.Quantity p,span{
+    font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.Total{
+  padding: 13px 40px 0 0;
+    font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+.formal{
+  display: flex;
+  justify-content: space-between;
+  margin:30px 0 0 13px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.mens{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin:15px 0 0 10px;
+}
+.mens img{
+  width: auto;
+  height: 70px;
+}
+.mens a{
+font-size: 18px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 400;
+color:black;
+text-decoration: none;
+}
+.mens a:hover{
+  color:blue;
+}
+.cart{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-right: 5%;
+  margin-top: 30px;
+}
+
+.qty-box{
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.qty-box button{
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #eee;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.qty-box input{
+  width: 50px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 25px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 25px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+font-size: 25px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 13px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 2px;
+}
+
+.men li a{
+  font-size: 14px;
+  line-height: 1.8;
+}
+.us li a{
+  font-size: 14px;
+  line-height: 1.8;
+
+}
+.bssseser h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 14px;
+line-height: 1.8;
+}
+
+.bssseste h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 30px;
+}
+.bsssessee h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 35px;
+}
+.fabra li a{
+  padding:7px;
+  font-size: 18px;
+}
+.foooter-box p{
+  font-size:25px;
+}
+ }
+
+ @media screen and (max-width:992px){
+
+.box1{
+  width: 90%;
+  height: 515px;
+  border-radius: 10px;
+  margin-left: 10%;
+}
+#order{
+  width: 86%;
+  height: 45px;
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 12px;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 12px;
+}
+#customer{
+  margin-left: 16px;
+  width: 65%;
+  height: 35px;
+  font-size: 13px;
+}
+#input-group{
+  margin-left: 24px;
+  width: 65%;
+  height: 35px;
+  font-size: 13px;
+}
+.area-box{
+  margin-top: 25px;
+    width: 65%;
+}
+.radio-item input{
+  width: 20px;
+  height: 18px;
+  margin-right: 3px;
+  cursor: pointer;
+}
+.radio-item{
+  font-size: 8px;
+}
+.delivery{
+  gap: 19px;
+}
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 40px; 
+}
+.text-group textarea{
+  padding: 10px;
+  width: 95%;
+  font-size: 12px;
+  margin-left: 10px;
+}
+#office{
+  margin-left: 22px;
+}
+#home{
+ width: 95%;
+}
+.box2{
+  width: 74%;
+  height: 530px;
+  margin-left: 60px;
+  margin-top: 5%;
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 35px;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 20px;
+}
+
+#coupon-input{
+  margin:3px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  font-size: 16px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 17px;
+}
+.mens img{
+  width: auto;
+  height: 64px;
+}
+.Charge-taka{
+  padding: 30px 0  0 20px;
+  gap: 80px;
+}
+.Charge-taka h5{
+  font-size: 18px;
+}
+
+.Charge-takar{
+  gap: 48px;
+}
+.Charge-takar h5{
+  font-size: 18px;
+}
+
+.Charge-takaer h5{
+  font-size: 18px;
+}
+.check-box input{
+  width: 20px;
+  
+}
+.check-box{
+  font-size: 18px;
+}
+.check-box span{
+  font-size: 18px;
+}
+.btne{
+  width: 62%;
+  height: 40px;
+  margin:14px 0 20px 53px;
+}
+.btne a{
+  padding: 6px;
+  font-size: 18px;
+}
+.box-Product{
+  width: 85%;
+  height: 245px;
+  margin-left: 9%;
+  margin-top: 60%;
+}
+#productText{
+  font-size: 15px;
+}
+.cart{
+  gap: 15px;
+  margin-top: 30px;
+}
+.box-ecommerce{
+  width: 93%;
+}
+.image p,span{
+  font-size: 16px;
+}
+.Quantity p,span{
+  font-size: 16px;
+}
+.Total{
+  font-size: 15px;
+}
+.qty-box button{
+  width: 36px;
+}
+
+.qty-box input{
+  width: 23px;
+}
+.price{
+  font-size: 14px;
+}
+#price{
+  font-size:14px;
+}
+.total{
+  font-size: 14px;
+}
+#total{
+ font-size: 14px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 25px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 25px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+font-size: 25px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 13px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 2px;
+}
+
+.men li a{
+  font-size: 14px;
+  line-height: 1.8;
+}
+.us li a{
+  font-size: 14px;
+  line-height: 1.8;
+
+}
+.bssseser h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 14px;
+line-height: 1.8;
+}
+
+.bssseste h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 30px;
+}
+.bsssessee h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 35px;
+}
+.fabra li a{
+  padding:7px;
+  font-size: 18px;
+}
+.foooter-box p{
+  font-size:25px;
+}
+ }
+
+  @media screen and (max-width:768px){
+ .box1{
+  width: 95%;
+  height: 510px;
+  border-radius: 10px;
+  margin-left: 10%;
+}
+
+#order{
+  width: 80%;
+  height: 42px;
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 10px;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 11px;
+}
+#customer{
+  margin-left: 16px;
+  width: 55%;
+  height: 35px;
+  font-size: 13px;
+}
+#input-group{
+  margin-left: 24px;
+  width: 55%;
+  height: 35px;
+  font-size: 13px;
+}
+.area-box{
+  margin-top: 25px;
+  width: 55%;
+}
+.radio-item input{
+  width: 20px;
+  height: 18px;
+  margin-right: 3px;
+  cursor: pointer;
+}
+.radio-item{
+  font-size: 8px;
+}
+.delivery{
+  gap: 19px;
+}
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 40px; 
+}
+.text-group textarea{
+  padding: 10px;
+  width: 69%;
+  font-size: 12px;
+  margin-left: 25px;
+}
+#office{
+  margin-left: 35px;
+}
+#home{
+ width: 69%;
+}
+.box2{
+  width: 78%;
+  height: 500px;
+  margin-left: 50px;
+
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 30px;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 18px;
+}
+
+#coupon-input{
+  margin:3px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  font-size: 16px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 17px;
+}
+.mens img{
+  width: auto;
+  height: 60px;
+}
+.Charge-taka{
+  padding: 30px 0  0 20px;
+  gap: 80px;
+}
+.Charge-taka h5{
+  font-size: 17px;
+}
+.Charge-takar{
+  gap: 43px;
+}
+.Charge-takar h5{
+  font-size: 17px;
+}
+
+.Charge-takaer h5{
+  font-size: 17px;
+}
+.check-box input{
+  width: 20px;
+  
+}
+.check-box{
+  font-size: 15px;
+}
+.check-box span{
+  font-size: 15px;
+}
+.btne{
+  width: 62%;
+  height: 38px;
+  margin:14px 0 20px 53px;
+}
+.btne a{
+  padding: 6px;
+  font-size: 15px;
+}
+.box-Product{
+  width: 83%;
+  height: 245px;
+  margin-left: 9%;
+  margin-top: 60%;
+}
+#productText{
+  font-size: 15px;
+}
+.cart{
+  gap: 15px;
+  margin-top: 30px;
+}
+.box-ecommerce{
+  width: 93%;
+}
+.image p,span{
+  font-size: 16px;
+}
+.Quantity p,span{
+  font-size: 16px;
+}
+.Total{
+  font-size: 15px;
+}
+.qty-box button{
+  width: 36px;
+}
+
+.qty-box input{
+  width: 23px;
+}
+.price{
+  font-size: 12px;
+}
+#price{
+  font-size:12px;
+}
+.total{
+  font-size: 12px;
+}
+#total{
+ font-size: 12px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 1px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 18px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 18px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.bssseses h3{
+font-size: 14px;
+padding-left: 15px;
+font-weight: 500;
+}
+.men li a{
+  padding-top: 12px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+.us li a{
+  padding-top: 12px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 14px;
+font-weight: 500;
+padding-left: 18px;
+}
+
+.cont li a{
+font-size: 12px;
+  line-height: 1.2;
+}
+
+.bssseste h3{
+font-size: 14px;
+font-weight: 400;
+padding-left: 22px;
+}
+.bsssessee h3{
+font-size: 14px;
+font-weight: 400;
+padding-left: 35px;
+}
+
+.fabra li a{
+  padding:5px;
+  font-size: 18px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+ }
+
+   @media screen and (max-width:576px){
+ .box1{
+  width: 90%;
+  height: 500px;
+  border-radius: 10px;
+  margin-left: 10%;
+}
+#order{
+  width: 75%;
+  height: 40px;
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 9px;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 8px;
+}
+#customer{
+  margin-left: 16px;
+  width: 56%;
+  height: 33px;
+  font-size: 11px;
+}
+#input-group{
+  margin-left: 24px;
+  width: 56%;
+  height: 33px;
+  font-size: 11px;
+}
+.area-box{
+  margin-top: 25px;
+  width: 56%;
+  height: 45px;
+}
+.radio-item input{
+  width: 20px;
+  height: 18px;
+  margin-right: 3px;
+  cursor: pointer;
+}
+.radio-item{
+  font-size: 5px;
+}
+.delivery{
+  gap: 20px;
+}
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 40px; 
+}
+.text-group textarea{
+  padding: 10px;
+  width: 78%;
+  font-size: 9px;
+  margin-left: 24px;
+}
+#office{
+  margin-left: 24px;
+}
+#home{
+ width: 78%;
+}
+.box2{
+  width: 86%;
+  height: 500px;
+  margin-left: 62px;
+ 
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 25px;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 18px;
+}
+
+#coupon-input{
+  margin:3px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  font-size: 12px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 16px;
+}
+.mens img{
+  width: auto;
+  height: 56px;
+}
+.Charge-taka{
+  padding: 30px 0  0 20px;
+  gap: 80px;
+}
+.Charge-taka h5{
+  font-size: 17px;
+}
+.Charge-takar{
+  gap: 43px;
+}
+.Charge-takar h5{
+  font-size: 17px;
+}
+
+.Charge-takaer h5{
+  font-size: 17px;
+}
+.check-box input{
+  width: 15px;
+}
+.check-box{
+  font-size: 13px;
+}
+.check-box span{
+  font-size: 13px;
+}
+.btne{
+  width: 62%;
+  height: 38px;
+  margin:14px 0 20px 53px;
+}
+.btne a{
+  padding: 6px;
+  font-size: 15px;
+}
+.box-Product{
+  width: 83%;
+  height: 245px;
+  margin-left: 9%;
+  margin-top: 63%;
+}
+.box-Product h2{
+  font-size: 18px;
+}
+#productText{
+  font-size: 8px;
+}
+.cart{
+  gap: 15px;
+  margin-top: 30px;
+}
+.box-ecommerce{
+  width: 94%;
+}
+.image p,span{
+  font-size: 12px;
+}
+.Quantity p,span{
+  font-size: 12px;
+}
+.Total{
+  font-size: 12px;
+}
+.qty-box button{
+  width: 20px;
+}
+
+.qty-box input{
+  width: 14px;
+}
+.price{
+  font-size: 8px;
+}
+#price{
+  font-size:8px;
+}
+.total{
+  font-size: 8px;
+}
+#total{
+ font-size: 8px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 1px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 14px;
+font-weight: 400;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 14px;
+font-weight: 400;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 9px;
+  line-height: 1.4;
+}
+.bssseses h3{
+font-size: 10px;
+padding-left: 15px;
+font-weight: 500;
+}
+.men li a{
+  padding-top: 12px;
+  font-size: 9px;
+  line-height: 1.2;
+}
+.us li a{
+  padding-top: 12px;
+  font-size: 8px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 10px;
+font-weight: 500;
+padding-left: 18px;
+}
+
+.cont li a{
+font-size: 8px;
+  line-height: 1.2;
+}
+
+.bssseste h3{
+font-size: 10px;
+font-weight: 400;
+padding-left: 22px;
+}
+.bsssessee h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 35px;
+}
+
+.fabra{
+  display: flex;
+  flex-direction: column;
+}
+.fabra li a{
+  padding:5px;
+  font-size: 14px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+ }
+
+ @media screen and (max-width:420px){
+ .box1{
+  width: 100%;
+  height: 510px;
+  border-radius: 10px;
+  margin-left: 10%;
+}
+#order{
+  width: 73%;
+  height: 35px;
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 6px;
+}
+label{
+  margin-top: 30px;
+  margin-left: 50px;
+  font-size: 6px;
+}
+#customer{
+  margin-left: 13px;
+  width: 50%;
+  height: 30px;
+  font-size: 7px;
+}
+#input-group{
+  margin-left: 20px;
+  width: 50%;
+  height: 30px;
+  font-size: 7px;
+}
+.area-box{
+  display: flex;
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 0px;
+  margin-top: 25px;
+  width: 58%;
+  height: 49px;
+  padding-right: 80px;
+}
+.radio-item input{
+  width: 13px;
+  height: 18px;
+  margin-right: 3px;
+  cursor: pointer;
+}
+.radio-item{
+  font-size: 7px;
+}
+.delivery{
+  gap: 12px;
+}
+.text{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.text-group{
+  margin-top: 40px; 
+}
+.text-group textarea{
+  padding: 10px;
+  width: 70%;
+  font-size: 8px;
+  margin-left: 24px;
+}
+#office{
+  margin-left: 24px;
+}
+#home{
+ width: 70%;
+}
+.box2{
+  width: 90%;
+  height: 580px;
+  margin-left: 55px;
+}
+.box2 h2{
+  padding:30px 0 0 20px;
+  font-size: 25px;
+}
+.box2 p{
+  padding:3px 0 0 20px;
+  font-size: 18px;
+}
+
+#coupon-input{
+  margin:3px 0 0 20px;
+}
+#coupon-input{
+  width: 70%;
+  font-size: 12px;
+}
+#box-apply{
+  width: 50%;
+  height: 40px;
+  font-size: 16px;
+}
+
+.Charge-taka{
+  padding: 30px 0  0 20px;
+  gap: 74px;
+}
+.Charge-taka h5{
+  font-size: 15px;
+}
+.Charge-takar{
+  gap: 41px;
+}
+.Charge-takar h5{
+  font-size: 15px;
+}
+
+.Charge-takaer h5{
+  font-size: 15px;
+}
+.check-box input{
+  width: 14px;
+}
+.check-box{
+  font-size: 12px;
+}
+.check-box span{
+  font-size: 12px;
+}
+.btne{
+  width: 62%;
+  height: 38px;
+  margin:14px 0 20px 53px;
+}
+.btne a{
+  padding: 6px;
+  font-size: 13px;
+}
+.box-Product{
+  width: 85%;
+  height: 245px;
+  margin-left: 9%;
+  margin-top:62%;
+}
+.box-Product h2{
+  font-size: 18px;
+}
+
+.cart{
+  gap: 10px;
+  margin-top: 30px;
+}
+.box-ecommerce{
+  width: 95%;
+}
+.image p,span{
+  font-size: 8px;
+}
+.Quantity p,span{
+  font-size: 8px;
+}
+.Total{
+  font-size: 8px;
+}
+.mens img{
+  width: auto;
+  height: 50px;
+}
+.qty-box button{
+  width: 28px;
+}
+
+.qty-box input{
+  width: 16px;
+  
+}
+#productText{
+  font-size: 8px;
+ 
+}
+.price{
+  font-size:9px;
+}
+#price{
+  font-size:9px;
+}
+.total{
+  font-size: 9px;
+}
+#total{
+ font-size: 9px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 2px;
+  padding: 8px;
+}
+.bssses h2{
+font-size: 9px;
+font-weight: 400;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 9px;
+font-weight: 400;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 8px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 9px;
+padding-left: 15px;
+font-weight: 400;
+}
+.men li a{
+  padding-top: 10px;
+  font-size: 8.5px;
+  line-height: 1.1;
+}
+.us li a{
+  padding-top: 10px;
+  font-size: 8.5px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 8.5px;
+  line-height: 1.2;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+
+.bssseste h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 10px;
+}
+.bsssessee h3{
+font-size: 8px;
+font-weight: 400;
+padding-left: 11px;
+}
+.fabra{
+  display: flex;
+  flex-direction: column;
+}
+.fabra li a{
+  padding:5px;
+  font-size: 10px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+
+ }
+
+
+
+ 

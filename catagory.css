@@ -1,0 +1,618 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+nav{
+background: #abbaab;
+}
+.btnen{
+width: 40%;
+margin-left: 10px;
+background-color: rgb(248, 234, 224);
+border-radius: 8px;
+}
+.btnen a{
+  color: black;
+  text-decoration: none;
+}
+.btnen:hover{
+  background-color: red;
+}
+.btnen a:hover{
+color: #fff;
+}
+.crad{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+.crad1{
+  width: 20%;
+  margin: 8px;
+  height: 250px;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  border-radius: 10px;
+  position: relative;
+}
+.crad1:hover{
+   border-radius:20px;
+  border: 2px solid black;
+  transition: all 2s .5s ease;
+  cursor: pointer;
+}
+.crad-image img{
+  width: 100%;
+  max-width: 420px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  
+}
+
+.lekha a{
+  text-decoration: none;
+  color:black;
+  font-family: "Archivo Black", sans-serif;
+  font-size: 25px;
+  font-weight: 600; 
+  padding-left: 50px;
+}
+.lekha a:hover{
+color: rgb(73, 73, 189);
+}
+footer{
+    background:#34495e;
+    margin-top: 20px;
+    width: 100%;
+    height: auto;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 10px;
+    color:#fff;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 70px;
+  padding: 40px;
+}
+.bssses h2{
+text-transform: uppercase;
+font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  color: #f26405;
+  text-transform: uppercase;
+  font-size: 30px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+}
+.bssses p{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.2;
+}
+.bssseses h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 8px;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.men{
+  display: flex;
+  flex-direction: column;
+}
+.men li a{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.men a:hover{
+  color:#2fff00;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.us{
+   display: flex;
+  flex-direction: column;
+}
+.us li a{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.us a:hover{
+  color:#2fff00;
+}
+.bssseser h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 15px;
+}
+/* ui er maje class tag diye display flex kore dewya  */
+.cont{
+  display: flex;
+  flex-direction: column;
+}
+.cont li a{
+ padding-top: 20px;
+font-size: 20px;
+font-family: "Montserrat", sans-serif;
+  line-height: 1.8;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+.cont a:hover{
+color:#2fff00;
+}
+.bssseste h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 25px;
+}
+.bsssessee h3{
+text-transform: uppercase;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 900;
+color: #f26405;
+padding-left: 35px;
+}
+.fabra{
+  display: flex;
+}
+.fabra li a{
+  padding:5px;
+  color: #fff;
+  font-size: 25px;
+}
+.foooter-box{
+  width: 100%;
+  height: auto;
+  background-color: #1e272e;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.foooter-box p{
+  padding-top: 20px;
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+}
+ .foooter-box span{
+  color:crimson;
+ }
+
+ @media screen and (max-width:1200px){
+
+.crad1{
+  width: 24%;
+}
+
+.lekha a{
+  font-size: 23px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 25px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 25px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+font-size: 25px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 13px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 2px;
+}
+
+.men li a{
+  font-size: 14px;
+  line-height: 1.8;
+}
+.us li a{
+  font-size: 14px;
+  line-height: 1.8;
+
+}
+.bssseser h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 14px;
+line-height: 1.8;
+}
+
+.bssseste h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 30px;
+}
+.bsssessee h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 35px;
+}
+.fabra li a{
+  padding:7px;
+  font-size: 18px;
+}
+.foooter-box p{
+  font-size:25px;
+}
+ }
+
+ @media screen and (max-width:992px){
+ .crad1{
+  width: 24%;
+  height: 230px;
+}
+.crad-image img{
+  width: 100%;
+  max-width: 420px;
+  height: 190px;
+}
+.lekha a{
+  font-size: 17px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  display: flex;
+  gap: 25px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 25px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+font-size: 25px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 13px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 2px;
+}
+
+.men li a{
+  font-size: 14px;
+  line-height: 1.8;
+}
+.us li a{
+  font-size: 14px;
+  line-height: 1.8;
+
+}
+.bssseser h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 14px;
+line-height: 1.8;
+}
+
+.bssseste h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 30px;
+}
+.bsssessee h3{
+font-size: 20px;
+font-weight: 500;
+padding-left: 35px;
+}
+.fabra li a{
+  padding:7px;
+  font-size: 18px;
+}
+.foooter-box p{
+  font-size:25px;
+}
+ }
+
+  @media screen and (max-width:768px){
+   .crad1{
+  width: 24%;
+  height: 180px;
+}
+.crad-image img{
+  width: 100%;
+  max-width: 420px;
+  height: 150px;
+}
+.lekha a{
+  font-size: 11px;
+  padding-left: 45px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 2px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 18px;
+font-weight: 500;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 18px;
+font-weight: 500;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.bssseses h3{
+font-size: 14px;
+padding-left: 15px;
+font-weight: 500;
+}
+.men li a{
+  padding-top: 12px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+.us li a{
+  padding-top: 12px;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 14px;
+font-weight: 500;
+padding-left: 18px;
+}
+
+.cont li a{
+font-size: 12px;
+  line-height: 1.2;
+}
+
+.bssseste h3{
+font-size: 14px;
+font-weight: 400;
+padding-left: 22px;
+}
+.bsssessee h3{
+font-size: 14px;
+font-weight: 400;
+padding-left: 35px;
+}
+
+.fabra li a{
+  padding:5px;
+  font-size: 18px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+ }
+
+   @media screen and (max-width:576px){
+   .crad1{
+  width: 24%;
+  height: 160px;
+}
+.crad-image img{
+  width: 100%;
+  max-width: 420px;
+  height: 120px;
+}
+.lekha a{
+  padding-left: 40px;
+  font-size: 8px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 1px;
+  padding: 12px;
+}
+.bssses h2{
+font-size: 14px;
+font-weight: 400;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 14px;
+font-weight: 400;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 9px;
+  line-height: 1.4;
+}
+.bssseses h3{
+font-size: 10px;
+padding-left: 15px;
+font-weight: 500;
+}
+.men li a{
+  padding-top: 12px;
+  font-size: 9px;
+  line-height: 1.2;
+}
+.us li a{
+  padding-top: 12px;
+  font-size: 8px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 10px;
+font-weight: 500;
+padding-left: 18px;
+}
+
+.cont li a{
+font-size: 8px;
+  line-height: 1.2;
+}
+
+.bssseste h3{
+font-size: 10px;
+font-weight: 400;
+padding-left: 22px;
+}
+.bsssessee h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 35px;
+}
+
+.fabra{
+  display: flex;
+  flex-direction: column;
+}
+.fabra li a{
+  padding:5px;
+  font-size: 14px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+ }
+
+ @media screen and (max-width:420px){
+  .crad{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+}
+ .crad1{
+  width: 22%;
+  height: 105px;
+}
+.crad-image img{
+  width: 100%;
+  max-width: 420px;
+  height: 80px;
+}
+.lekha a{
+  padding-left: 32px;
+  font-size:5px;
+}
+/* display flex dewya jate kore alada alada hoi */
+.full{
+  gap: 2px;
+  padding: 8px;
+}
+.bssses h2{
+font-size: 9px;
+font-weight: 400;
+}
+/* span er color dewya 3ta */
+.bssses span{
+  font-size: 9px;
+font-weight: 400;
+}
+.bssses p{
+  padding-top: 2px;
+  font-size: 8px;
+  line-height: 1.2;
+}
+.bssseses h3{
+font-size: 9px;
+padding-left: 15px;
+font-weight: 400;
+}
+.men li a{
+  padding-top: 10px;
+  font-size: 8.5px;
+  line-height: 1.1;
+}
+.us li a{
+  padding-top: 10px;
+  font-size: 8.5px;
+  line-height: 1.2;
+}
+
+.bssseser h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 10px;
+}
+
+.cont li a{
+font-size: 8.5px;
+  line-height: 1.2;
+  text-decoration: none;
+  color:#F8EFBA;
+}
+
+.bssseste h3{
+font-size: 9px;
+font-weight: 400;
+padding-left: 10px;
+}
+.bsssessee h3{
+font-size: 8px;
+font-weight: 400;
+padding-left: 11px;
+}
+.fabra{
+  display: flex;
+  flex-direction: column;
+}
+.fabra li a{
+  padding:5px;
+  font-size: 10px;
+}
+
+.foooter-box p{
+  font-size: 10px;
+}
+
+ }

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="order.css">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- bootstrep navbar  start-->
+  <header>
+    <nav class="navbar navbar-expand-lg 
+   ">
+      <div class="container-fluid">
+        <a class="navbar-brand $blue-500
+  " href="#">Khan Shop</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse p-1 " id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="e-commerce.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">All Products </a>
+            </li>
+              <li class="nav-item">
+                <a class="nav-link" href="Contact.html">Contact Us </a>
+              </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                ShopBy Category
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="pant.html">Pant</a></li>
+                <li><a class="dropdown-item" href="shirts.html">Shirt</a></li>
+                <li><a class="dropdown-item" href="t-shirts.html">T-Shirt</a></li>
+                <li><a class="dropdown-item" href="polo.html">PoLo</a></li>
+                <li><a class="dropdown-item" href="shoes.html">Shoes</a></li>
+                <li>
+                <li><a class="dropdown-item" href="panjabi.html">Panjabi</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+  
+                <li><a class="dropdown-item" href="catagory.html">View All Category</a></li>
+            </li>
+          </ul>
+          </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+            <button class="btn btn-outline-success" type="submit">Search</button>
+            <button class="btnen btn-outline-success" type="submit"><a href="login.html">Long In</a></button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- bootstrep navbar End-->
+   <!-- box start -->
+  <div class="box">
+    <!-- frist box  -->
+    <div class="box1">
+   <div class="upor">
+   <input type="text"  id="order" placeholder="নিচের তথ্যগুলো সঠিকভাবে পূরণ করে কনফার্ম অর্ডার বাটনে ক্লিক করুন।">
+  </div>
+  <form action="">
+   <label for="">কাস্টমারের নাম : <span style="color:red">*</span></label>
+    <input type="text" placeholder="Type customer's name here." id="customer" required><br><br>
+      
+      <label for="">মোবাইল নম্বর : <span style="color:red">*</span></label>
+      <input type="number" placeholder="Type customer's phone number." id="input-group" required><br><br>
+<!-- radio item -->
+    <div class="delivery">
+      <label for="">ডেলিভারি এরিয়া :<span style="color:red"> *</span></label>
+          <div class="area-box">
+            <label class="radio-item">
+              <input type="radio" name="area" checked>
+                ঢাকা শহর (100 টাকা)
+            </label>
+
+                <label class="radio-item">
+                  <input type="radio" name="area" checked>
+                    ঢাকার বাইরে (120 টাকা)
+                </label>
+          </div>
+      </div>
+      <!-- text area -->
+      <div class="text">
+            <label for="">কাস্টমারের ঠিকানা : </label>
+          <div class="text-group">
+            <textarea name="office Address" id="home" placeholder="Type customer's address here." rows="3.5" cols="59"></textarea>
+          </div>
+      </div>
+
+      <div class="text">
+        <label for="">নোট (অপশনাল):</label>
+        <div class="text-group">
+          <textarea name="office Address" id="office" placeholder="আপনি চাইলে কোন নোট লেখতে পারেন।" rows="3.5" cols="59"></textarea>
+        </div>
+      </div>
+      </div>
+</form>
+<!-- secend box -->
+    <div class="box2">
+    <h2>Your Order</h2>
+    <p>Coupon Code</p>
+    <div class="box-input">
+      <input type="text" placeholder="Enter coupon code" id="coupon-input">
+     <a href="#">
+        <input type="text" id="box-apply" placeholder="Apply">
+      </a>
+    </div>
+    <div class="Charge-taka">
+    <h5>Buying Subtotal</h5>
+    <p>Tk 937</p>
+    </div>
+      <div class="Charge-takar">
+        <h5>Our Delivery Charge</h5>
+        <p>Tk 120</p>
+      </div><hr>
+        <div class="Charge-takaer">
+          <h5>Buying Total</h5>
+          <p>Tk 1057</p>
+        </div>
+        <label class="check-box">
+        <input type="checkbox" id="check">
+        I agree to <span style="color:rgb(31, 193, 169)">the terms and conditions*</span>
+        </label>
+
+          <div class="btne">
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i>
+              অর্ডার করুন</a>
+          </div>
+    </div>
+</div>
+<!-- box end -->
+ <div class="box-Product">
+  <h2>Product Overview</h2>
+  <div class="box-ecommerce">
+    <div class="image">
+<p>Image </p>
+<span>Product</span>
+    </div>
+    <div class="Quantity">
+   <p>Buy Price</p>
+   <span>Quantity</span>
+    </div>
+    <div class="Total">
+<p>Total</p>
+    </div>
+  </div>
+ <div class="formal">
+  <div class="mens">
+  <img src="image-pant/pant1.png" alt="pant">
+  
+  <a href="#" id="productText" onclick="changeItem()">mens formal pant classic beige</a>
+
+  </div>
+<div class="cart">
+  <span class="price">TK <span id="price">1057</span></span>
+
+  <div class="qty-box">
+    <button onclick="decrease()">-</button>
+    <input type="text" id="qty" value="1">
+    <button onclick="increase()">+</button>
+  </div>
+
+  <span class="total">TK <span id="total">990</span></span>
+</div>
+ </div>
+
+ </div>
+ <footer>
+  <!-- footer start -->
+  <footer>
+    <div class="full">
+      <div class="bssses">
+        <h2><span>Khan</span>Shop</h3>
+          <p>Khan Shop is an online Product delivery platform<br>providing fresh and delicious meals.<br><br>We serve quality
+             with fast delivery and<br>affordable price.<br><br>Best Product service in your city since 2026.</p>
+      </div>
+      <div class="bssseses">
+        <h3>Product</h3>
+        <!--   ui er maje class tag diye display flex kore dewya -->
+        <ul class="men">
+          <li><a href="e-commerce.html">Menu</a></li>
+          <li><a href="catagory.html">Category</a></li>
+          <li><a href="#">review</a></li>
+        </ul>
+      </div>
+      <div class="bssseser">
+        <h3>Company</h3>
+        <!--   ui er maje class tag diye display flex kore dewya -->
+        <ul class="us">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="bssseste">
+        <h3>Support</h3>
+        <!--   ui er maje class tag diye display flex kore dewya -->
+        <ul class="cont">
+          <li><a href="Contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="bsssessee">
+        <h3>Reach us</h3>
+        <!--   ui er maje class tag diye display flex kore dewya -->
+        <ul class="fabra">
+          <!-- icon facebook instagram twitter youtube -->
+          <li><a href="https://www.facebook.com/polash.khan.225569 ">
+              <i class="fa-brands fa-facebook"></i>
+            </a></li>
+          <li><a href="https://www.instagram.com/polash_19?igsh=ZmRsa2Z2MGR0Y3Fv"><i
+                class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+        </ul>
+      </div>
+    </div>
+            <div class="foooter-box">
+              <p>Copyright &copy <span>2026</span> All Responsive</p>
+            </div>
+  </footer>
+  <!-- footer end -->
+ </footer>
+</body>
+<script src="bootstrap.bundle.min.js"></script>
+<script src="order.js"></script>
+</html>
